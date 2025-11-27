@@ -28,7 +28,7 @@
                 <div class="flex items-center">
                     <a href="index.html" class="flex items-center">
                         <i class="fas fa-graduation-cap text-3xl text-primary mr-2"></i>
-                        <span class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">DIU Academy</span>
+                        <span class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">DIU Micro-Credentials Academy</span>
                     </a>
                 </div>
                 <div class="hidden md:flex items-center space-x-8">
@@ -479,4 +479,3 @@
     </script>
 </body>
 </html>
-```
